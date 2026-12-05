@@ -39,12 +39,12 @@ The one exception is HauntChat, which needs a network to reach the AI you choose
 | [Mataoto](https://github.com/drawerdev/mataoto) | A music player that turns an old Android phone into a music-only device. No INTERNET permission, 2.6 MB | 5.0+ (tested on real devices, 5.1–17) | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
 | [Mataoto Lite](https://github.com/drawerdev/mataotolite) | The light edition of Mataoto — a music player that can also be your home screen. No INTERNET permission | 2.1–14 (does not install on 15+) | **Available now** |
 | [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline TOTP authenticator. Codes are generated on the device and stay on the device. No INTERNET permission | 2.1+ | **Available now** |
-| HauntChat | AI chat for old devices (bring your own key). Needs a network to reach the AI | — | In preparation |
+| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old devices (bring your own key). Needs a network to reach the AI you choose; Android 2.3–4.4 connects through a small relay on your PC | 2.3+ (tested on real devices, 4.0–17) | **Available now** |
 | PocketHop | An ultralight app for moving files between devices locally | — | In preparation |
 | TrailPocket | Offline maps | Designed for 4.4 | In preparation |
 
-Mataoto, Mataoto Lite and Kurakagi are public today. The others are finished
-or in development, and each will appear here when it is ready — not before.
+Mataoto, Mataoto Lite, Kurakagi and HauntChat are public today. The other two
+are in development, and each will appear here when it is ready — not before.
 
 ## Elsewhere
 
