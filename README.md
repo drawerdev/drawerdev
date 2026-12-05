@@ -23,7 +23,7 @@ So the apps here follow one rule:
 > **Connect only to put information in. After that, the device lives on its own.**
 
 - Offline by default — no account, no feed, nothing phoning home
-- No ads, ever
+- No ads and no tracking inside the apps
 - Free
 - Small enough for the phones they revive
 
@@ -36,10 +36,10 @@ The one exception is HauntChat, which needs a network to reach the AI you choose
 
 | App | What it does | Android | Status |
 |---|---|---|---|
-| [Mataoto](https://github.com/drawerdev/mataoto) | A music player that turns an old Android phone into a music-only device. No INTERNET permission, 2.6 MB | 5.0+ (tested on real devices, 5.1–17) | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
-| [Mataoto Lite](https://github.com/drawerdev/mataotolite) | The light edition of Mataoto — a music player that can also be your home screen. No INTERNET permission | 2.1–14 (does not install on 15+) | **Available now** |
-| [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline TOTP authenticator. Codes are generated on the device and stay on the device. No INTERNET permission | 2.1+ | **Available now** |
-| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old devices (bring your own key). Needs a network to reach the AI you choose; Android 2.3–4.4 connects through a small relay on your PC | 2.3+ (tested on real devices, 4.0–17) | **Available now** |
+| [Mataoto](https://github.com/drawerdev/mataoto) | Turn an old Android phone into a music player worth looking at. | 5.0+ (tested on real devices, 5.1–17) | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
+| [Mataoto Lite](https://github.com/drawerdev/mataotolite) | A light music player and home screen for old Android phones. | 2.1–14 (does not install on 15+) | **Available now** |
+| [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline two-factor authenticator (TOTP) for old Android phones. | 2.1+ | **Available now** |
+| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Bring your own key. | 2.3+ (one APK; 5.0+ connects directly, 2.3–4.4 through a small relay on your PC; tested on real devices, 4.0–17) | **Available now** |
 | PocketHop | An ultralight app for moving files between devices locally | — | In preparation |
 | TrailPocket | Offline maps | Designed for 4.4 | In preparation |
 
