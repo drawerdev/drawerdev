@@ -6,7 +6,7 @@ I build the tiny apps that bring them back.
 
 **Tiny offline apps for Android 2.1 to 17.**
 Designed down to Android 2.1, depending on the app.
-Tested on real devices from Android 4.0 to 17 — not just emulators.
+Tested on real devices from Android 2.3 to 17 — not just emulators.
 
 Website: https://drawerdev.github.io/
 
@@ -39,8 +39,8 @@ The one exception is HauntChat, which needs a network to reach the AI you choose
 | [Mataoto](https://github.com/drawerdev/mataoto) | Turn an old Android phone into a music player worth looking at. | 5.0+ (tested on real devices, 5.1–17) | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
 | [Mataoto Lite](https://github.com/drawerdev/mataotolite) | A light music player and home screen for old Android phones. | 2.1–14 (does not install on 15+) | **Available now** |
 | [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline two-factor authenticator (TOTP) for old Android phones. | 2.1+ | **Available now** |
-| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Bring your own key. | 2.3+ (one APK; 5.0+ connects directly, 2.3–4.4 through a small relay on your PC; tested on real devices, 4.0–17) | **Available now** |
-| PocketHop | An ultralight app for moving files between devices locally | — | In preparation |
+| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Bring your own key. | 2.3+ (one APK; 5.0+ connects directly, 2.3–4.4 through a small relay on your PC; tested on real devices, 2.3–17) | **Available now** |
+| PocketHop | An ultralight app for moving files between devices locally | 2.3+ | In preparation |
 | TrailPocket | Offline maps | Designed for 4.4 | In preparation |
 
 Mataoto, Mataoto Lite, Kurakagi and HauntChat are public today. The other two
