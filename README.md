@@ -36,10 +36,10 @@ The one exception is HauntChat, which needs a network to reach the AI you choose
 
 | App | What it does | Android | Status |
 |---|---|---|---|
-| [Mataoto](https://github.com/drawerdev/mataoto) | Turn an old Android phone into a music player worth looking at. | 5.0+ (tested on real devices, 5.1–17) | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
-| [Mataoto Lite](https://github.com/drawerdev/mataotolite) | A light music player and home screen for old Android phones. | 2.1–14 (does not install on 15+) | **Available now** |
+| [Mataoto](https://github.com/drawerdev/mataoto) | Turn an old Android phone into a music player worth looking at. | 5.0+ | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
+| [Mataoto Lite](https://github.com/drawerdev/mataotolite) | A light music player and home screen for old Android phones. | 2.1–14 | **Available now** |
 | [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline two-factor authenticator (TOTP) for old Android phones. | 2.1+ | **Available now** |
-| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Bring your own key. | 2.3+ / BlackBerry 10 (one APK; 5.0+ connects directly; 4.4 and older reach some AI services directly and most through a small relay on your PC; tested on real devices, 2.3–17 and a BlackBerry Classic) | **Available now** |
+| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Bring your own key. | 2.3–17 / BlackBerry 10 | **Available now** |
 | PocketHop | An ultralight app for moving files between devices locally | 2.3+ | In preparation |
 | TrailPocket | Offline maps | Designed for 4.4 | In preparation |
 
