@@ -1,12 +1,12 @@
 # drawerdev
 
-**Reviving old phones.**
-I build the tiny apps that bring them back.
-古い端末をよみがえらせる。アプリは自作です。
+**Apps for old Android phones — and new ones.**
+Give the phone in your drawer a job again. Every app is under 3 MB.
 
-**Tiny offline apps for Android 2.1 to 17.**
-Designed down to Android 2.1, depending on the app.
-Tested on real devices from Android 2.3 to 17 — not just emulators.
+**古い Android でも、新しい Android でも。軽いアプリを作っています。**
+引き出しのスマホを、現役のサブ機に。どれも 3 MB 以下。
+
+Tested on real phones from Android 2.3 to 17 — not just emulators.
 
 Website: https://drawerdev.github.io/
 
@@ -16,7 +16,7 @@ Website: https://drawerdev.github.io/
 
 Old phones are not e-waste. Given one job, a phone from ten years ago
 can still do that job well — as a music player, an authenticator,
-a map, a way to move a file.
+an AI chat, a map.
 
 So the apps here follow one rule:
 
@@ -34,17 +34,15 @@ The one exception is HauntChat, which needs a network to reach the AI you choose
 
 ## The shelf
 
-| App | What it does | Android | Status |
-|---|---|---|---|
-| [Mataoto](https://github.com/drawerdev/mataoto) | Turn an old Android phone into a music player worth looking at. | 5.0+ | **Beta — available now** ([website](https://mataoto.netlify.app/en/)) |
-| [Mataoto Lite](https://github.com/drawerdev/mataotolite) | A light music player and home screen for old Android phones. | 2.1–14 | **Available now** |
-| [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline two-factor authenticator (TOTP) for old Android phones. | 2.1+ | **Available now** |
-| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old Android phones. Start free, or bring your own key. | 2.3–17 / BlackBerry 10 | **Available now** |
-| PocketHop | An ultralight app for moving files between devices locally | 2.3+ | In preparation |
-| TrailPocket | Offline maps | Designed for 4.4 | In preparation |
+| App | What it does | Android |
+|---|---|---|
+| [Mataoto](https://github.com/drawerdev/mataoto) / [Lite](https://github.com/drawerdev/mataotolite) | A music player worth looking at. Turns an old phone into a dedicated player.<br>眺めて楽しい音楽プレイヤー。古いスマホを音楽専用機に。 | 2.1–17 |
+| [Kurakagi](https://github.com/drawerdev/kurakagi) | An offline two-factor authenticator (TOTP) for old and new Android phones.<br>通信しない 2 段階認証（TOTP）。古い端末でも、新しい端末でも。 | 2.1–17 |
+| [HauntChat](https://github.com/drawerdev/hauntchat) | AI chat for old and new Android phones. Start free, or bring your own key.<br>古い端末でも、新しい端末でも使える AI チャット。無料で始められます。自分のキーも使えます。 | 2.3–17 / BlackBerry 10 |
+| [TrailPocket](https://github.com/drawerdev/trailpocket) | Offline map, search and walking or cycling routes for old and new Android phones.<br>通信しない地図。検索と、徒歩・自転車の道案内も。 | 4.4–17 |
 
-Mataoto, Mataoto Lite, Kurakagi and HauntChat are public today. The other two
-are in development, and each will appear here when it is ready — not before.
+Android 5.0–17: Mataoto. Android 4.4 and older, or if you want it lighter: Mataoto Lite (up to 14).
+Android 5.0〜17 は Mataoto。4.4 以前か、軽さ優先なら Lite（14 まで）。
 
 ## Elsewhere
 
